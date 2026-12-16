@@ -36,9 +36,9 @@ workflows:
   ci:
     jobs:
       - smoke_test:
-          version: 3.16.0a2
+          version: 3.16.0a3
           poetry: false
       - smoke_test:
           name: smoke_test-freethreading
-          version: 3.16.0a2t
+          version: 3.16.0a3t
           poetry: false
